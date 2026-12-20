@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GastronoMi | Empadão e brownie por encomenda</title>
+  <meta name="description" content="Empadão de frango, carne-seca, palmito e camarão, individual ou para 6 pessoas, e brownies. Monte o pedido, veja o total e peça pelo WhatsApp.">
+  <meta name="theme-color" content="#721522">
+  <meta name="color-scheme" content="light">
+  <meta name="format-detection" content="telephone=no">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="GastronoMi">
+  <meta property="og:title" content="GastronoMi | Empadões e brownies por encomenda">
+  <meta property="og:description" content="Empadão e brownie por encomenda. Escolha os sabores e peça pelo WhatsApp.">
+  <link rel="canonical" href="https://angelpolicarpo.github.io/gastronomi/">
+  <meta property="og:url" content="https://angelpolicarpo.github.io/gastronomi/">
+  <meta property="og:image" content="https://angelpolicarpo.github.io/gastronomi/assets/img/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Empadão dourado iluminado pelo forno, com a frase Todo mundo quer a primeira fatia.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/libre-caslon-condensed-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+  <noscript><style>.topo__pedido,.topo__nav,.servico,.apoio {display:none!important}</style></noscript>
+  <script src="assets/js/dados.js" defer></script>
+  <script src="assets/js/pedido.js" defer></script>
+</head>
+<body id="inicio">
+  <svg width="0" height="0" class="simbolos" aria-hidden="true" focusable="false">
+    <symbol id="sacola" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" d="M4.5 7.5h15L21 21H3zM8.5 10V6a3.5 3.5 0 0 1 7 0v4"/></symbol>
+    <symbol id="menos" viewBox="0 0 20 20"><path d="M3 10h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="mais" viewBox="0 0 20 20"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+    <symbol id="trigo" viewBox="0 0 60 26"><g fill="currentColor">
+      <path d="M2 17Q22 16 54 7c-16 6-34 11-52 11zM51 8q1-6 9-7-1 6-9 7M44 10q-2-6 4-10 3 5-4 10M36 12Q32 6 37 2q4 5-1 10M27 15Q20 10 24 4q7 3 3 11M17 17Q9 14 9 8q8 1 8 9M43 11q9-1 11 5-7 2-11-5M34 14q9 0 10 6-8 1-10-6M24 16q9-1 10 7-8-1-10-7M14 18q7 0 9 7-7 0-9-7"/>
+    </g></symbol>
+    <symbol id="seta" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="whats" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  </svg>
+
+  <span class="ancora" id="recheios"></span>
+  <span class="ancora" id="brownies"></span>
+  <a class="pular" href="#pedido">Pular para o pedido</a>
+  <p class="sr-only" role="status" aria-live="polite" data-anuncio></p>
+  <p class="faixa" data-rascunho hidden></p>
+
+  <header class="topo" data-topo>
+    <a class="marca" href="#inicio" aria-label="GastronoMi, voltar ao início">
+      <svg viewBox="0 0 56 48" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.4">
+        <path d="M19 14c3-4-5-6 0-10m9 9c4-5-5-6 0-11m9 12c3-4-5-6 0-10M5 27c5-14 40-14 46 0M4 28c4-5 7 5 12 0s7 5 12 0 7 5 12 0 8 5 12 0l-5 13c-7 4-31 4-38 0zM16 34l1 5m10-4v5m12-6-1 5M23 22l-2 2m9-2-2 2m9-1-2 2"/>
+      </svg><span>Gastrono<em>Mi</em></span></a>
+    <nav class="topo__nav" id="navegacao" aria-label="Principal">
+      <a href="#recheios" aria-current="location">Empadões</a>
+      <a href="#brownies">Brownies</a>
+      <a href="#festas">Festas</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <button class="topo__pedido" type="button" aria-label="Meu pedido" data-abrir-pedido aria-haspopup="dialog">
+      <svg aria-hidden="true"><use href="#sacola"/></svg>
+      <span data-so-vazio>Meu pedido</span><b data-total data-so-cheio hidden></b><strong data-quantidade>0</strong>
+    </button>
+  </header>
+
+  <main>
+    <section tabindex="-1" class="abertura" id="pedido" aria-label="Cardápio">
+      <div class="abertura__centro">
+        <div class="abertura__texto">
+          <p class="sobretitulo"><svg aria-hidden="true"><use href="#trigo"/></svg>Feito por encomenda</p>
+          <div aria-live="polite" aria-atomic="true">
+            <h1><span data-produto>Empadão</span> <em><span data-sabor>de frango</span><svg aria-hidden="true" viewBox="0 0 220 18" preserveAspectRatio="none"><path fill="currentColor" d="M1 16C44 2 157-6 218 8c3 1 2 3-2 3C142 4 69 9 3 18Z"/></svg></em></h1>
+            <p class="descricao" data-descricao>Frango desfiado e bem temperado, com requeijão cremoso.</p>
+          </div>
+          <noscript><p>Ative o JavaScript para ver os sabores ou <a href="https://wa.me/5512997183652">peça diretamente pelo WhatsApp</a>.</p></noscript>
+          <div class="compra" data-compra hidden>
+            <fieldset>
+              <legend class="sr-only">Escolha o tamanho</legend>
+              <div class="formatos" data-formatos></div>
+            </fieldset>
+            <div class="acoes">
+              <div class="qtd" role="group" aria-label="Quantidade">
+                <button type="button" data-menos aria-label="Diminuir quantidade"><svg aria-hidden="true"><use href="#menos"/></svg></button>
+                <output data-unidades aria-label="Unidades">1</output>
+                <button type="button" data-mais aria-label="Aumentar quantidade"><svg aria-hidden="true"><use href="#mais"/></svg></button>
+              </div>
+              <button class="botao adicionar" type="button" data-adicionar>
+                <svg aria-hidden="true"><use href="#sacola"/></svg><span>Adicionar ao pedido</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="destaques" role="group" aria-label="Seleção de sabor">
+          <div class="destaques__foto" data-destaque>
+            <picture class="tabua">
+              <img src="assets/img/empadao-tabua-1536.webp" srcset="assets/img/empadao-tabua-768.webp 768w, assets/img/empadao-tabua-1536.webp 1536w" sizes="(max-width: 50rem) 100vw, 52vw" width="1536" height="1024" alt="Empadão de frango com uma fatia cortada, sobre uma tábua de madeira" fetchpriority="high">
+            </picture>
+            <svg class="riscos" viewBox="0 0 85 72" aria-hidden="true" fill="currentColor">
+              <path d="M62 47Q15 12 22 9Q28 5 62 47M75 37Q61 -1 68 1T75 37M53 61Q0 60 2 53T53 61"/>
+            </svg>
+            <svg class="selo" viewBox="0 0 140 140" aria-label="Feito com carinho" role="img">
+              <defs>
+                <path id="arco" d="M24 70a46 46 0 0 1 92 0"/>
+                <path id="base" d="M15 70a55 55 0 0 0 110 0"/>
+              </defs>
+              <path fill="var(--ouro)" d="M138.7 70.0 138.3 71.8 137.4 73.5 136.3 75.2 135.3 76.9 134.8 78.5 134.9 80.3 135.4 82.1 136.0 84.0 136.4 86.0 136.3 87.8 135.5 89.4 134.2 90.9 132.7 92.2 131.3 93.5 130.4 95.0 130.0 96.7 130.0 98.6 130.2 100.6 130.1 102.6 129.5 104.3 128.3 105.7 126.6 106.8 124.8 107.7 123.1 108.6 121.8 109.8 121.0 111.3 120.6 113.2 120.2 115.2 119.6 117.0 118.5 118.5 117.0 119.6 115.2 120.2 113.2 120.6 111.3 121.0 109.8 121.8 108.6 123.1 107.7 124.8 106.8 126.6 105.7 128.3 104.3 129.5 102.6 130.1 100.6 130.2 98.6 130.0 96.7 130.0 95.0 130.4 93.5 131.3 92.2 132.7 90.9 134.2 89.4 135.5 87.8 136.3 86.0 136.4 84.0 136.0 82.1 135.4 80.3 134.9 78.5 134.8 76.9 135.3 75.2 136.3 73.5 137.4 71.8 138.3 70.0 138.7 68.2 138.3 66.5 137.4 64.8 136.3 63.1 135.3 61.5 134.8 59.7 134.9 57.9 135.4 56.0 136.0 54.0 136.4 52.2 136.3 50.6 135.5 49.1 134.2 47.8 132.7 46.5 131.3 45.0 130.4 43.3 130.0 41.4 130.0 39.4 130.2 37.4 130.1 35.7 129.5 34.3 128.3 33.2 126.6 32.3 124.8 31.4 123.1 30.2 121.8 28.7 121.0 26.8 120.6 24.8 120.2 23.0 119.6 21.5 118.5 20.4 117.0 19.8 115.2 19.4 113.2 19.0 111.3 18.2 109.8 16.9 108.6 15.2 107.7 13.4 106.8 11.7 105.7 10.5 104.3 9.9 102.6 9.8 100.6 10.0 98.6 10.0 96.7 9.6 95.0 8.7 93.5 7.3 92.2 5.8 90.9 4.5 89.4 3.7 87.8 3.6 86.0 4.0 84.0 4.6 82.1 5.1 80.3 5.2 78.5 4.7 76.9 3.7 75.2 2.6 73.5 1.7 71.8 1.3 70.0 1.7 68.2 2.6 66.5 3.7 64.8 4.7 63.1 5.2 61.5 5.1 59.7 4.6 57.9 4.0 56.0 3.6 54.0 3.7 52.2 4.5 50.6 5.8 49.1 7.3 47.8 8.7 46.5 9.6 45.0 10.0 43.3 10.0 41.4 9.8 39.4 9.9 37.4 10.5 35.7 11.7 34.3 13.4 33.2 15.2 32.3 16.9 31.4 18.2 30.2 19.0 28.7 19.4 26.8 19.8 24.8 20.4 23.0 21.5 21.5 23.0 20.4 24.8 19.8 26.8 19.4 28.7 19.0 30.2 18.2 31.4 16.9 32.3 15.2 33.2 13.4 34.3 11.7 35.7 10.5 37.4 9.9 39.4 9.8 41.4 10.0 43.3 10.0 45.0 9.6 46.5 8.7 47.8 7.3 49.1 5.8 50.6 4.5 52.2 3.7 54.0 3.6 56.0 4.0 57.9 4.6 59.7 5.1 61.5 5.2 63.1 4.7 64.8 3.7 66.5 2.6 68.2 1.7 70.0 1.3 71.8 1.7 73.5 2.6 75.2 3.7 76.9 4.7 78.5 5.2 80.3 5.1 82.1 4.6 84.0 4.0 86.0 3.6 87.8 3.7 89.4 4.5 90.9 5.8 92.2 7.3 93.5 8.7 95.0 9.6 96.7 10.0 98.6 10.0 100.6 9.8 102.6 9.9 104.3 10.5 105.7 11.7 106.8 13.4 107.7 15.2 108.6 16.9 109.8 18.2 111.3 19.0 113.2 19.4 115.2 19.8 117.0 20.4 118.5 21.5 119.6 23.0 120.2 24.8 120.6 26.8 121.0 28.7 121.8 30.2 123.1 31.4 124.8 32.3 126.6 33.2 128.3 34.3 129.5 35.7 130.1 37.4 130.2 39.4 130.0 41.4 130.0 43.3 130.4 45.0 131.3 46.5 132.7 47.8 134.2 49.1 135.5 50.6 136.3 52.2 136.4 54.0 136.0 56.0 135.4 57.9 134.9 59.7 134.8 61.5 135.3 63.1 136.3 64.8 137.4 66.5 138.3 68.2 Z"/>
+              <circle cx="70" cy="70" r="60" stroke="currentColor" fill="none"/>
+              <text><textPath href="#arco" startOffset="50%">FEITO COM</textPath></text>
+              <text><textPath href="#base" startOffset="50%">CARINHO</textPath></text>
+              <path fill="currentColor" d="M70 96C15 64 57 29 70 56 88 27 122 66 70 96M20 65l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM120 65l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/>
+            </svg>
+          </div>
+          <div class="sabores" data-sabores hidden>
+            <button class="seta" type="button" aria-label="Sabor anterior" data-anterior><svg aria-hidden="true"><use href="#seta"/></svg></button>
+            <div class="sabores__lista" role="group" aria-label="Sabores" data-lista></div>
+            <button class="seta" type="button" aria-label="Próximo sabor" data-proximo><svg aria-hidden="true"><use href="#seta"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="servico" aria-label="Encomendas">
+      <div class="miolo">
+        <div>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="10" width="36" height="32" rx="5"/><path d="M15 6v9M33 6v9M6 20h36M16 30l5 5 11-11"/></svg>
+          <div><h2>Planeje seu pedido</h2><p data-atendimento="prazo"></p></div>
+        </div>
+        <div>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 36h15V11H5v7m1 18H3v-8m27-10h8l7 9v9h-3m-8 0h-4m0-9h15M2 23h12m-5 5h9"/><circle cx="11" cy="36" r="4.5"/><circle cx="38" cy="36" r="4.5"/></svg>
+          <div><h2>Entrega ou retirada</h2><p>Combine pelo WhatsApp.<span data-cidade></span></p></div>
+        </div>
+        <div data-combo hidden>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 23h34v19H7zM4 15h40v8H4zm20 0v27M24 15C17-5 1 15 16 15h8c7-20 23 0 8 0zM16 30l8-7 8 7"/></svg>
+          <div><h2 data-combo-titulo></h2><p data-combo-intro></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cena" id="festas" aria-labelledby="festas-titulo">
+      <div class="cena__texto">
+        <p class="sobretitulo"><svg aria-hidden="true"><use href="#trigo"/></svg>Festas e eventos</p>
+        <h2 id="festas-titulo">Uma fornada só para <em>a sua festa.</em></h2>
+        <p>Conte a data e o número de convidados. A gente sugere sabores e quantidades e envia o orçamento.</p>
+        <a class="botao" target="_blank" rel="noopener" href="https://wa.me/5512997183652" data-whats="Olá, GastronoMi! Quero uma encomenda para festa.&#10;&#10;Número de pessoas:&#10;Data:&#10;Bairro:"><svg aria-hidden="true"><use href="#whats"/></svg>Pedir orçamento</a>
+      </div>
+      <picture class="cena__foto"><img src="assets/img/festa-1536.webp" srcset="assets/img/festa-768.webp 768w, assets/img/festa-1536.webp 1536w" sizes="(max-width:50rem) 95vw, 46vw" width="1536" height="1024" alt="Mesa de festa posta no jardim com flores e guardanapos xadrez" loading="lazy" decoding="async"></picture>
+    </section>
+
+    <section class="quem" aria-labelledby="quem-titulo" data-quem hidden>
+      <div class="miolo quem__grade">
+        <div data-quem-foto></div>
+        <div><h2 id="quem-titulo"></h2><p data-quem-texto></p></div>
+      </div>
+    </section>
+
+    <section class="depoimentos" aria-labelledby="depoimentos-titulo" data-depoimentos hidden>
+      <div class="miolo">
+        <h2 id="depoimentos-titulo">Quem já cortou</h2>
+        <ul class="depoimentos__lista" data-depoimentos-lista></ul>
+      </div>
+    </section>
+
+    <section class="apoio" id="duvidas" aria-labelledby="duvidas-titulo">
+      <div class="miolo apoio__grade">
+        <div>
+          <h2 id="duvidas-titulo">Antes de <em>pedir</em></h2>
+          <div class="apoio__duvidas" data-duvidas></div>
+          <p class="apoio__contato">Ficou com alguma dúvida? <a target="_blank" rel="noopener" href="https://wa.me/5512997183652" data-whats="Olá, GastronoMi! Tenho uma dúvida: ">Pergunte no WhatsApp</a>.</p>
+        </div>
+        <aside class="atendimento">
+          <h3>Atendimento</h3>
+          <dl class="ficha">
+            <div><dt>Entrega</dt><dd data-atendimento="entrega"></dd></div>
+            <div><dt>Retirada</dt><dd data-atendimento="retirada"></dd></div>
+            <div><dt>Horário</dt><dd data-atendimento="horario"></dd></div>
+            <div><dt>Pagamento</dt><dd data-pagamentos></dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="rodape">
+    <div class="miolo rodape__grade">
+      <a class="marca" href="#inicio" aria-label="GastronoMi, voltar ao início"><span>Gastrono<em>Mi</em></span></a>
+      <a href="#inicio">Voltar ao início ↑</a>
+      <ul>
+        <li><a target="_blank" rel="noopener" href="https://wa.me/5512997183652" data-whats="Olá, GastronoMi!">WhatsApp</a></li>
+        <li hidden><a target="_blank" rel="noopener" href="https://www.instagram.com/" data-instagram>Instagram</a></li>
+      </ul>
+      <p class="rodape__nota"><span data-empresa hidden></span> Imagens ilustrativas.</p>
+    </div>
+  </footer>
+
+  <!-- Gaveta: o que foi escolhido e os dados da entrega -->
+  <dialog class="gaveta" data-gaveta aria-labelledby="gaveta-titulo">
+    <form class="gaveta__form" data-form novalidate>
+      <header class="gaveta__topo">
+        <h2 id="gaveta-titulo" tabindex="-1">Seu pedido</h2>
+        <button class="gaveta__fechar" type="button" data-fechar aria-label="Fechar"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4l12 12M16 4L4 16"/></svg></button>
+      </header>
+      <div class="gaveta__corpo">
+        <div class="gaveta__vazia" data-so-vazio>
+          <p>Nada escolhido ainda.</p>
+          <a href="#pedido" class="botao" data-fechar>Escolher sabores</a>
+        </div>
+        <div data-so-cheio hidden>
+          <ul class="linhas" data-linhas></ul>
+          <div class="gaveta__acoes">
+            <a href="#pedido" data-fechar>Continuar escolhendo</a>
+            <button class="gaveta__esvaziar" type="button" data-esvaziar>Esvaziar pedido</button>
+          </div>
+          <div class="sugestao" data-sugestao hidden></div>
+        <div class="campos">
+          <div class="campo">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" aria-describedby="erro-nome">
+            <p class="campo__erro" id="erro-nome" hidden></p>
+          </div>
+          <fieldset class="campo">
+            <legend>Como você quer receber?</legend>
+            <div class="opcoes opcoes--duas">
+              <label class="opcao"><input type="radio" name="modo" value="entrega" checked><span>Entrega</span></label>
+              <label class="opcao"><input type="radio" name="modo" value="retirada"><span>Retirada</span></label>
+            </div>
+          </fieldset>
+          <div class="campo" data-endereco>
+            <label for="endereco">Endereço com bairro</label>
+            <input id="endereco" name="endereco" type="text" autocomplete="street-address" aria-describedby="erro-endereco ajuda-endereco">
+            <p class="campo__erro" id="erro-endereco" hidden></p>
+            <p class="campo__ajuda" id="ajuda-endereco">A taxa de entrega é confirmada no WhatsApp.</p>
+          </div>
+          <fieldset class="campo" aria-describedby="erro-dia">
+            <legend>Para que dia?</legend>
+            <div class="opcoes opcoes--dias" data-dias></div>
+            <p class="campo__erro" id="erro-dia" hidden></p>
+          </fieldset>
+          <div class="campo">
+            <label for="hora">A partir de que horas?</label>
+            <select id="hora" name="hora" data-horas></select>
+          </div>
+          <fieldset class="campo">
+            <legend>Como prefere pagar?</legend>
+            <div class="opcoes" data-pagamento-opcoes></div>
+          </fieldset>
+          <div class="campo">
+            <label for="obs">Observação <span>(opcional)</span></label>
+            <textarea id="obs" name="obs" rows="2"></textarea>
+          </div>
+        </div>
+        </div>
+      </div>
+      <footer class="gaveta__pe" data-so-cheio hidden>
+        <dl class="soma">
+          <div data-linha-desconto hidden><dt>Desconto do combo</dt><dd data-desconto></dd></div>
+          <div class="soma__total"><dt>Total dos itens</dt><dd data-total></dd></div>
+        </dl>
+        <button class="botao botao--whats" type="submit"><svg aria-hidden="true"><use href="#whats"/></svg>Enviar pelo WhatsApp</button>
+        <p class="gaveta__enviado" tabindex="-1" data-enviado hidden>O WhatsApp abriu com o seu pedido. Toque em enviar na conversa para concluir.</p>
+      </footer>
+    </form>
+  </dialog>
+
+  <button class="barra" type="button" data-barra data-abrir-pedido hidden><span class="barra__itens" data-contador-texto></span><strong data-total></strong><span>Ver pedido <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#seta"/></svg></span></button>
+</body>
+</html>
